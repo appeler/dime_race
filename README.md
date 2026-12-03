@@ -24,3 +24,13 @@ We then export out the file.
 ### Data
 
 Data will be posted at: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/M5K7VR
+
+<!-- adjacent:start -->
+
+## 🔗 Adjacent Repositories
+
+- [appeler/nom-de-broom](https://github.com/appeler/nom-de-broom) — Deduplicate and parse list of \`dirty names'
+
+_Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
+
+<!-- adjacent:end -->
