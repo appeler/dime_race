@@ -29,7 +29,7 @@ Data will be posted at: https://dataverse.harvard.edu/dataset.xhtml?persistentId
 
 ## 🔗 Adjacent Repositories
 
-- [appeler/nom-de-broom](https://github.com/appeler/nom-de-broom) — Deduplicate and parse list of \`dirty names'
+- [appeler/outkast](https://github.com/appeler/outkast) — Using data from over 140M+ Indians from the SECC 2011, we map last names to caste \(SC, ST, Other\)
 
 _Powered by [Adjacent](https://github.com/gojiplus/adjacent)_
 
